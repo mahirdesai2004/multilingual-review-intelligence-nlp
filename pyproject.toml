@@ -1,0 +1,22 @@
+[project]
+name = "multilingual-review-intelligence-nlp"
+version = "0.1.0"
+description = "LinguaSense: Multilingual E-Commerce Review Intelligence System"
+authors = [
+    { name = "Mahir Desai" }
+]
+dependencies = [
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "nltk",
+    "gensim",
+    "matplotlib",
+    "seaborn",
+    "langdetect",
+    "transformers",
+    "torch",
+    "tqdm",
+    "requests",
+    "kaggle"
+]
