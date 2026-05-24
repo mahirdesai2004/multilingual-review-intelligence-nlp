@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Models and Large Files
+*.pkl
+*.csv
+bert_model/
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
+results/checkpoint-*/

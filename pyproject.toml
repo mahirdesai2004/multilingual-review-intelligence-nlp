@@ -9,14 +9,10 @@ dependencies = [
     "pandas",
     "numpy",
     "scikit-learn",
-    "nltk",
-    "gensim",
     "matplotlib",
     "seaborn",
-    "langdetect",
-    "transformers",
-    "torch",
-    "tqdm",
-    "requests",
-    "kaggle"
+    "nltk",
+    "datasets",
+    "ipykernel",
+    "tqdm"
 ]

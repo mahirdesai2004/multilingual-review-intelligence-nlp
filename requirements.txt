@@ -5,3 +5,8 @@ matplotlib
 seaborn
 nltk
 datasets
+ipykernel
+tqdm
+xgboost
+wordcloud
+vaderSentiment

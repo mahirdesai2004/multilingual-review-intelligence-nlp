@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+scipy
+scikit-learn
+nltk
+vaderSentiment
+joblib
+pydantic
+transformers
+torch
+sentencepiece
